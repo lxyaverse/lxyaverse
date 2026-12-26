@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=Lakshya%20Mittal&fontSize=42&fontAlignY=28&desc=Full%20Stack%20Developer%20•%20Open%20Source%20Contributor%20•%20AI%20Engineer&descAlignY=48&descSize=16"/>
+<img width="100%" src="assets/header.svg" alt="Lakshya Mittal. Full stack developer, open source contributor and AI engineer"/>
 
 # Hi 👋, I'm Lakshya
 
@@ -8,7 +8,6 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/Profile%20Views-3K-ff69b4?style=for-the-badge" />
 <img src="https://img.shields.io/github/followers/lxyaverse?style=for-the-badge&color=blue" />
 <img src="https://img.shields.io/badge/Open%20To-Collaborate-success?style=for-the-badge" />
 
@@ -27,8 +26,22 @@
 * 🏆 GSSoC Contributor
 * ⚡ Building and shipping projects continuously
 * 📫 Reach me at **[lakshyamittal583@gmail.com](mailto:lakshyamittal583@gmail.com)**
-* 🌐 Portfolio: **https://lakshya-dev.vercel.app**
+* 🌐 Portfolio: **https://lxya-portfolio.vercel.app**
+
 ---
+
+## 🔥 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top"><h3>🧠 <a href="https://github.com/lxyaverse/Synapse-Ai">Synapse AI</a></h3>Turns your study material into a tutor that cites its sources and quizzes you.<br><br><img src="https://skillicons.dev/icons?i=react,fastapi" height="32" alt="React, FastAPI"/><br><a href="https://synapse-ai-three-omega.vercel.app">Live demo →</a></td>
+<td width="50%" valign="top"><h3>🎮 <a href="https://github.com/lxyaverse/driftline">Driftline</a></h3>League of Legends scouting that shows what a team changed, not just its averages.<br><br><img src="https://skillicons.dev/icons?i=python,fastapi" height="32" alt="Python, FastAPI"/><br><a href="https://driftline-psi-gray.vercel.app/">Live demo →</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>🕸️ <a href="https://github.com/lxyaverse/decisiongraph-forge">DecisionGraph</a></h3>Warns you in Jira when new work goes against a past architecture decision.<br><br><img src="https://skillicons.dev/icons?i=js" height="32" alt="JavaScript"/></td>
+<td width="50%" valign="top"><h3>🏝️ <a href="https://github.com/lxyaverse/dynamic-island">Dynamic Island</a></h3>A standalone Windows build of <a href="https://github.com/devcode90/Dynamic-Island-for-Windows">devcode90's mod</a>.<br><br><img src="https://skillicons.dev/icons?i=cpp" height="32" alt="C++"/></td>
+</tr>
+</table>
 
 ---
 
@@ -110,11 +123,11 @@
 ---
 
 
-## 📈 Contribution Graph
+## 🏙️ My Year in 3D
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lxyaverse&theme=tokyo-night"/>
+<img width="100%" src="https://raw.githubusercontent.com/lxyaverse/lxyaverse/3d-output/profile-night-rainbow.svg" alt="3D graph of my GitHub contributions"/>
 
 </div>
 

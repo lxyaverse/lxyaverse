@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Lakshya Mittal. Full stack developer, open source contributor and AI engineer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16161e"/><stop offset=".55" stop-color="#1f2145"/><stop offset="1" stop-color="#3a1f5c"/></linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dcfff"/><stop offset=".5" stop-color="#bb9af7"/><stop offset="1" stop-color="#ff7eb6"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7aa2f7"/><stop offset=".5" stop-color="#bb9af7"/><stop offset="1" stop-color="#7aa2f7"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#bb9af7" stop-opacity=".45"/><stop offset="1" stop-color="#bb9af7" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1200" height="400" rx="20"/></clipPath>
+</defs>
+<style>.l{animation:l 5s ease-in-out infinite}@keyframes l{50%{transform:translateY(-9px)}}.c{animation:c 6s ease-in-out infinite}@keyframes c{50%{transform:translateY(-14px)}}.w{animation:w 14s linear infinite}.w2{animation-duration:22s;animation-direction:reverse}@keyframes w{to{transform:translateX(-1200px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="400" fill="url(#bg)"/>
+<ellipse cx="880" cy="190" rx="380" ry="230" fill="url(#glow)"/>
+<path class="w w2" d="M0 352 q150 -34 300 0 t300 0 q150 -34 300 0 t300 0 q150 -34 300 0 t300 0 q150 -34 300 0 t300 0 V400 H0 Z" fill="url(#w)" opacity=".25"/>
+<path class="w" d="M0 368 q150 -26 300 0 t300 0 q150 -26 300 0 t300 0 q150 -26 300 0 t300 0 q150 -26 300 0 t300 0 V400 H0 Z" fill="url(#w)" opacity=".5"/>
+<g class="c" style="animation-delay:-1s">
+<polygon fill="#bb9af7" points="620,64 640,74 620,84 600,74"/>
+<polygon fill="#7650c4" points="600,74 620,84 620,104 600,94"/>
+<polygon fill="#6040a5" points="640,74 620,84 620,104 640,94"/></g><g class="c" style="animation-delay:-3s">
+<polygon fill="#7dcfff" points="664,248 678,255 664,262 650,255"/>
+<polygon fill="#2a7fb0" points="650,255 664,262 664,276 650,269"/>
+<polygon fill="#1f6690" points="678,255 664,262 664,276 678,269"/></g><g class="c" style="animation-delay:-2s">
+<polygon fill="#ff7eb6" points="76,49 89,55.5 76,62 63,55.5"/>
+<polygon fill="#b8407a" points="63,55.5 76,62 76,75 63,68.5"/>
+<polygon fill="#983263" points="89,55.5 76,62 76,75 89,68.5"/></g><g class="c" style="animation-delay:-4s">
+<polygon fill="#7aa2f7" points="520,281 531,286.5 520,292 509,286.5"/>
+<polygon fill="#3d5fb8" points="509,286.5 520,292 520,303 509,297.5"/>
+<polygon fill="#304c98" points="531,286.5 520,292 520,303 531,297.5"/></g>
+<text x="70" y="172" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-1" fill="url(#name)">Lakshya Mittal</text>
+<text x="73" y="220" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="600" fill="#e4e8ff">Full Stack Developer · AI Engineer</text>
+<text x="73" y="254" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#a9b1d6">Open Source Contributor</text>
+<g class="l" style="animation-delay:-2.4s">
+<polygon fill="#b8407a" points="730,238 880,296 880,312 730,254"/>
+<polygon fill="#983263" points="1030,238 880,296 880,312 1030,254"/>
+<polygon fill="#ff7eb6" points="880,180 1030,238 880,296 730,238"/>
+<polygon fill="url(#shine)" points="880,180 1030,238 880,296 730,238"/>
+<text x="1052" y="253" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#ff7eb6">Data</text></g><g class="l" style="animation-delay:-1.6s">
+<polygon fill="#7650c4" points="730,188 880,246 880,262 730,204"/>
+<polygon fill="#6040a5" points="1030,188 880,246 880,262 1030,204"/>
+<polygon fill="#bb9af7" points="880,130 1030,188 880,246 730,188"/>
+<polygon fill="url(#shine)" points="880,130 1030,188 880,246 730,188"/>
+<text x="1052" y="203" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#bb9af7">AI</text></g><g class="l" style="animation-delay:-0.8s">
+<polygon fill="#3d5fb8" points="730,138 880,196 880,212 730,154"/>
+<polygon fill="#304c98" points="1030,138 880,196 880,212 1030,154"/>
+<polygon fill="#7aa2f7" points="880,80 1030,138 880,196 730,138"/>
+<polygon fill="url(#shine)" points="880,80 1030,138 880,196 730,138"/>
+<text x="1052" y="153" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#7aa2f7">API</text></g><g class="l" style="animation-delay:0.0s">
+<polygon fill="#2a7fb0" points="730,88 880,146 880,162 730,104"/>
+<polygon fill="#1f6690" points="1030,88 880,146 880,162 1030,104"/>
+<polygon fill="#7dcfff" points="880,30 1030,88 880,146 730,88"/>
+<polygon fill="url(#shine)" points="880,30 1030,88 880,146 730,88"/>
+<text x="1052" y="103" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#7dcfff">Interface</text></g>
+</g></svg>
