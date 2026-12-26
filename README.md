@@ -4,7 +4,7 @@
 
 # Hi 👋, I'm Lakshya
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Building+Bridgr;Open+Source+Contributor;GSSoC+Contributor;Exploring+AI+Engineering;Learning+AWS+and+DevOps;Building+Projects+Every+Day" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Building+Maplewood;Open+Source+Contributor;GSSoC+Contributor;Exploring+AI+Engineering;Learning+AWS+and+DevOps;Building+Projects+Every+Day" />
 
 <br>
 
@@ -27,6 +27,25 @@
 * ⚡ Building and shipping projects continuously
 * 📫 Reach me at **[lakshyamittal583@gmail.com](mailto:lakshyamittal583@gmail.com)**
 * 🌐 Portfolio: **https://lxya-portfolio.vercel.app**
+
+---
+
+## 🍁 Now Building: Maplewood
+
+<div align="center">
+
+<a href="https://maplewood.onrender.com"><img width="100%" src="assets/maplewood.png" alt="Maplewood, a calm, blocky multiplayer study town in an autumn forest"/></a>
+
+**A cozy multiplayer study town in a golden autumn forest.**
+
+Sit in a café or the library, start a focus timer and study alongside your friends.<br>
+On breaks, walk by the river, build with blocks and grow a garden.
+
+<img src="https://skillicons.dev/icons?i=js,nodejs,threejs" height="36" alt="JavaScript, Node.js, Three.js"/>
+
+<a href="https://maplewood.onrender.com"><img src="https://img.shields.io/badge/Play_in_your_browser-D9622B?style=for-the-badge" alt="Play Maplewood in your browser"/></a>
+
+</div>
 
 ---
 
